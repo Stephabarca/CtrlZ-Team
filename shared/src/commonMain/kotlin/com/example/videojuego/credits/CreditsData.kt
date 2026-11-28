@@ -59,7 +59,7 @@ object CreditsData {
         ),
         Department(
             "MENTORES",
-            listOf(Role("Mentores", "Kevin", "Beatriz")),
+            listOf(Role("Mentores", "Kevin Andrés Hernández Rostrán ", "Beatriz Trujillo Dubon ")),
         ),
     )
 

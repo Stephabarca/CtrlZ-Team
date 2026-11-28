@@ -67,8 +67,8 @@ El equipo utilizó herramientas de IAG como apoyo; el detalle (herramientas, tar
 
 ## Equipo
 
-Equipo **CtrlZ**: [COMPLETAR: nombres de los integrantes y su rol].
+Equipo **CtrlZ**: [Stephanía Abarca Fernández, Cristopher Buzo Alfaro, Luis Vega Araya].
 
 ## Créditos
 
-Inspirado en las ideas de *Sobre el mito del amor romántico. Amores cinematográficos y educación*, de Alicia Pascual Fernández. Música y efectos: ver el anexo de IAG (sección Recursos de arte y audio).
+Inspirado en las ideas de *Sobre el mito del amor romántico. Amores cinematográficos y educación*, de Alicia Pascual Fernández. Música: ver el anexo de IAG (sección Recursos de arte y audio).
